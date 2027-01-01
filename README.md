@@ -2,7 +2,7 @@
 
 # Veli VPN
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · [简体中文](README.zh.md) · [العربية](README.ar.md) · [فارسی](README.fa.md)
 
 A free VPN app for Windows, macOS, Linux, Android and Android TV. Paste a link from your VPN service, or let the app set up a VPN on your own server. No sign-up, no email.
 
@@ -167,8 +167,8 @@ All of this is in Settings.
 
 - **Start with the system** and connect right away. On from the install.
 - **Reconnect** after a drop. On from the start.
-- **Fallback servers.** After three failures the app moves to another server.
-- **Networks.** In an unknown network, a café or a hotel, the VPN turns on by itself. At home it can turn off.
+- **Fallback servers.** After three failures the app moves to another server. Off until you turn it on.
+- **Networks.** You list the networks you trust. In any other one, a café or a hotel, the app can turn the VPN on by itself, and at home it can turn it off.
 - **A schedule** by days and hours.
 - **Pause** for 15 minutes, 30 minutes or an hour, then the VPN comes back by itself. Turn the button on first: Settings → Connection → Pause.
 - **Quick connections.** A server and its protection in one button, one set per place.
