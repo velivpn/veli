@@ -56,6 +56,6 @@ Look in the [docs](https://velivpn.com/docs/troubleshoot/) first. If the answer 
 
 ## About this repository
 
-It is a page about Veli and a place for questions. The source code is not published here, the installers are on the website.
+The code is private for now. This repository is here for the download links, docs and questions. The installers are on the website.
 
 Veli is free. [Terms](https://velivpn.com/terms/) · [Privacy](https://velivpn.com/privacy/)
