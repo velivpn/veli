@@ -6,11 +6,11 @@
 
 Бесплатный VPN-клиент для Windows, macOS, Linux, Android и Android TV. Вставьте ссылку от своего VPN-сервиса или поставьте VPN на свой сервер прямо из приложения. Без регистрации и почты.
 
-**[Скачать последнюю версию](https://github.com/velivpn/veli/releases/latest)** · [Сайт](https://velivpn.com/ru/) · [Справка](https://velivpn.com/ru/docs/)
+**[Скачать](https://velivpn.com/ru/download/)** · [Сайт](https://velivpn.com/ru/) · [Справка](https://velivpn.com/ru/docs/)
 
 ## Скачать
 
-| Система | Что брать | С сайта |
+| Система | Что брать | |
 |---|---|---|
 | Windows 10 и 11, x64 | установщик, `.exe` | [Скачать](https://velivpn.com/dl/windows/) |
 | Windows без установки | portable, `.zip` | [Скачать](https://velivpn.com/dl/windows-portable/) |
@@ -20,7 +20,7 @@
 | Fedora 40+, Arch | `.AppImage` | [Скачать](https://velivpn.com/dl/linux-appimage/) |
 | Android 8.0 и новее, Android TV | `.apk` | [Скачать](https://velivpn.com/dl/android/) |
 
-Если сайт у вас не открывается, те же файлы лежат в [Releases](https://github.com/velivpn/veli/releases/latest). Файлы для Android: [veli-android](https://github.com/velivpn/veli-android/releases/latest).
+Ссылки всегда ведут на последнюю версию. Файлы поменьше для Android, под один процессор: [veli-android](https://github.com/velivpn/veli-android).
 
 Что спросит первый запуск на каждой системе: [Установка и обновление](https://velivpn.com/ru/docs/install/).
 
@@ -34,27 +34,15 @@
 
 ## Проверить файл
 
-В каждом выпуске есть файл `SHA256SUMS`. Сумма скачанного файла должна совпасть со строкой, где стоит его имя.
-
-Windows:
+Суммы SHA-256 всех файлов стоят внизу [страницы скачивания](https://velivpn.com/ru/download/). Сумма вашего файла должна быть такой же.
 
 ```
-certutil -hashfile Veli-1.17.0-x64-setup.exe SHA256
+certutil -hashfile <файл> SHA256   # Windows
+shasum -a 256 <файл>               # macOS
+sha256sum <файл>                   # Linux
 ```
 
-Linux:
-
-```
-sha256sum -c --ignore-missing SHA256SUMS
-```
-
-macOS:
-
-```
-shasum -a 256 Veli-1.17.0-universal.dmg
-```
-
-Скачивайте Veli только отсюда и с [velivpn.com](https://velivpn.com/ru/download/).
+Скачивайте Veli только с [velivpn.com](https://velivpn.com/ru/download/).
 
 ## Вопросы и ошибки
 
@@ -62,8 +50,6 @@ shasum -a 256 Veli-1.17.0-universal.dmg
 
 ## Об этом репозитории
 
-Здесь установщики и эта страница. Исходный код не опубликован, поэтому в архивах "Source code", которые GitHub сам добавляет к выпуску, лежит только эта страница.
+Это страница о Veli и место для вопросов. Исходный код здесь не опубликован, установщики лежат на сайте.
 
 Veli бесплатный. [Условия](https://velivpn.com/ru/terms/) · [Конфиденциальность](https://velivpn.com/ru/privacy/)
-
-Внутри установщиков есть sing-box и OpenVPN под лицензией GPL. Архивы с их исходным кодом приложены к каждому выпуску.

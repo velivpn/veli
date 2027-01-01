@@ -6,11 +6,11 @@
 
 A free VPN app for Windows, macOS, Linux, Android and Android TV. Paste a link from your VPN service, or let the app set up a VPN on your own server. No sign-up, no email.
 
-**[Download the latest version](https://github.com/velivpn/veli/releases/latest)** · [Website](https://velivpn.com) · [Docs](https://velivpn.com/docs/)
+**[Download](https://velivpn.com/download/)** · [Website](https://velivpn.com) · [Docs](https://velivpn.com/docs/)
 
 ## Download
 
-| System | What to take | From the website |
+| System | What to take | |
 |---|---|---|
 | Windows 10 and 11, x64 | installer, `.exe` | [Download](https://velivpn.com/dl/windows/) |
 | Windows without an install | portable, `.zip` | [Download](https://velivpn.com/dl/windows-portable/) |
@@ -20,7 +20,7 @@ A free VPN app for Windows, macOS, Linux, Android and Android TV. Paste a link f
 | Fedora 40+, Arch | `.AppImage` | [Download](https://velivpn.com/dl/linux-appimage/) |
 | Android 8.0 and newer, Android TV | `.apk` | [Download](https://velivpn.com/dl/android/) |
 
-If the website doesn't open on your network, take the same files from [Releases](https://github.com/velivpn/veli/releases/latest). The Android files are in [veli-android](https://github.com/velivpn/veli-android/releases/latest).
+The links always lead to the latest version. Smaller files for Android, one per processor: [veli-android](https://github.com/velivpn/veli-android).
 
 What the first launch asks on each system: [Install and update](https://velivpn.com/docs/install/).
 
@@ -34,27 +34,15 @@ What the first launch asks on each system: [Install and update](https://velivpn.
 
 ## Check the file
 
-Every release has a `SHA256SUMS` file. The sum of your download has to match the line with its name.
-
-Windows:
+The SHA-256 sum of every file is at the bottom of the [download page](https://velivpn.com/download/). The sum of your file has to be the same.
 
 ```
-certutil -hashfile Veli-1.17.0-x64-setup.exe SHA256
+certutil -hashfile <file> SHA256   # Windows
+shasum -a 256 <file>               # macOS
+sha256sum <file>                   # Linux
 ```
 
-Linux:
-
-```
-sha256sum -c --ignore-missing SHA256SUMS
-```
-
-macOS:
-
-```
-shasum -a 256 Veli-1.17.0-universal.dmg
-```
-
-Download Veli only from here and from [velivpn.com](https://velivpn.com/download/).
+Download Veli only from [velivpn.com](https://velivpn.com/download/).
 
 ## More from Veli
 
@@ -68,8 +56,6 @@ Look in the [docs](https://velivpn.com/docs/troubleshoot/) first. If the answer 
 
 ## About this repository
 
-It holds the installers and this page. The source code is not published, so the "Source code" archives that GitHub adds to every release contain only this page.
+It is a page about Veli and a place for questions. The source code is not published here, the installers are on the website.
 
 Veli is free. [Terms](https://velivpn.com/terms/) · [Privacy](https://velivpn.com/privacy/)
-
-The installers include sing-box and OpenVPN, which are under the GPL. Archives with their source code are attached to every release.
