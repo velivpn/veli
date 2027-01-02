@@ -12,6 +12,11 @@
 
 برنامه روی کامپیوتر به زبان انگلیسی است، برای همین نام دکمه‌ها در این صفحه به انگلیسی نوشته شده است.
 
+<p>
+<img src="images/en/home.webp" width="49%" alt="صفحهٔ اصلی با VPN روشن">
+<img src="images/en/profiles.webp" width="49%" alt="صفحهٔ Profiles">
+</p>
+
 - [دانلود](#دانلود)
 - [نصب](#نصب)
 - [اتصال در چهار مرحله](#اتصال-در-چهار-مرحله)
@@ -29,13 +34,13 @@
 
 | سیستم | کدام فایل | |
 |---|---|---|
-| Windows 10 و 11، پردازندهٔ x64 | فایل نصب، `.exe` | [دانلود](https://velivpn.com/dl/windows/) |
-| Windows بدون نصب | نسخهٔ قابل‌حمل، `.zip` | [دانلود](https://velivpn.com/dl/windows-portable/) |
-| macOS 12 و جدیدتر، Apple Silicon و Intel | `.dmg` | [دانلود](https://velivpn.com/dl/macos-arm64/) |
-| Ubuntu 22.04+، Debian 12+، Linux Mint 21+ | `.deb`، x86_64 | [دانلود](https://velivpn.com/dl/linux-deb/) |
-| همان سیستم‌ها روی ARM64 | `.deb`، ARM64 | [دانلود](https://velivpn.com/dl/linux-deb-arm64/) |
-| Fedora 40+، Arch | `.AppImage` | [دانلود](https://velivpn.com/dl/linux-appimage/) |
-| Android 8.0 و جدیدتر، Android TV | `.apk` | [دانلود](https://velivpn.com/dl/android/) |
+| Windows 10 و 11، پردازندهٔ x64 | فایل نصب، <code dir="ltr">.exe</code> | [دانلود](https://velivpn.com/dl/windows/) |
+| Windows بدون نصب | نسخهٔ قابل‌حمل، <code dir="ltr">.zip</code> | [دانلود](https://velivpn.com/dl/windows-portable/) |
+| macOS 12 و جدیدتر، Apple Silicon و Intel | <code dir="ltr">.dmg</code> | [دانلود](https://velivpn.com/dl/macos-arm64/) |
+| Ubuntu 22.04+، Debian 12+، Linux Mint 21+ | <code dir="ltr">.deb</code>، x86_64 | [دانلود](https://velivpn.com/dl/linux-deb/) |
+| همان سیستم‌ها روی ARM64 | <code dir="ltr">.deb</code>، ARM64 | [دانلود](https://velivpn.com/dl/linux-deb-arm64/) |
+| Fedora 40+، Arch | <code dir="ltr">.AppImage</code> | [دانلود](https://velivpn.com/dl/linux-appimage/) |
+| Android 8.0 و جدیدتر، Android TV | <code dir="ltr">.apk</code> | [دانلود](https://velivpn.com/dl/android/) |
 
 این لینک‌ها همیشه به آخرین نسخه می‌رسند. فایل‌های کوچک‌تر Android، هر کدام برای یک پردازنده: [veli-android](https://github.com/velivpn/veli-android).
 
@@ -51,7 +56,7 @@
 
 ### macOS
 
-1. فایل `.dmg` را باز کنید و Veli را به Applications ببرید.
+1. فایل <code dir="ltr">.dmg</code> را باز کنید و Veli را به Applications ببرید.
 2. بار اول macOS می‌گوید نمی‌تواند برنامه را تأیید کند. پیام را ببندید، System Settings ← Privacy & Security را باز کنید، پایین صفحه کنار سطر Veli Client روی «Open Anyway» بزنید. این کار فقط یک بار لازم است.
 3. دکمهٔ اعلان بالای پنجره را بزنید و گذرواژه را وارد کنید: مؤلفهٔ سیستمی نصب می‌شود که تونل را برقرار می‌کند.
 
@@ -78,7 +83,7 @@ chmod +x Veli-*.AppImage
 
 <div dir="rtl">
 
-با AppImage دکمهٔ اعلان بالای پنجره را بزنید و گذرواژهٔ سیستم را وارد کنید: مؤلفهٔ سیستمی یک بار نصب می‌شود. با `.deb` از قبل نصب است. برنامه روی Ubuntu 20.04 و Debian 11 اجرا نمی‌شود.
+با AppImage دکمهٔ اعلان بالای پنجره را بزنید و گذرواژهٔ سیستم را وارد کنید: مؤلفهٔ سیستمی یک بار نصب می‌شود. با <code dir="ltr">.deb</code> از قبل نصب است. برنامه روی Ubuntu 20.04 و Debian 11 اجرا نمی‌شود.
 
 ### Android و تلویزیون
 
@@ -101,10 +106,10 @@ chmod +x Veli-*.AppImage
 
 | چه دارید | چه شکلی است |
 |---|---|
-| لینک یک سرور | `vless://`، `vmess://`، `trojan://`، `ss://`، `hysteria2://`، `tuic://`، `veli://` |
-| اشتراک (لینک ساب) | نشانی‌ای که با `https://` شروع می‌شود |
-| فایل WireGuard یا AmneziaWG | `.conf` |
-| فایل OpenVPN | `.ovpn` |
+| لینک یک سرور | <code dir="ltr">vless://</code>، <code dir="ltr">vmess://</code>، <code dir="ltr">trojan://</code>، <code dir="ltr">ss://</code>، <code dir="ltr">hysteria2://</code>، <code dir="ltr">tuic://</code>، <code dir="ltr">veli://</code> |
+| اشتراک (لینک ساب) | نشانی‌ای که با <code dir="ltr">https://</code> شروع می‌شود |
+| فایل WireGuard یا AmneziaWG | <code dir="ltr">.conf</code> |
+| فایل OpenVPN | <code dir="ltr">.ovpn</code> |
 | اشتراک Clash | نشانی یا فایل YAML |
 
 - یک لینک یک ردیف در Profiles می‌شود. اشتراک یک گروه با سرورهای خودش می‌شود و خودش به‌روز می‌ماند.
@@ -117,6 +122,10 @@ chmod +x Veli-*.AppImage
 بیشتر: [لینک یا اشتراک](https://velivpn.com/fa/docs/subscriptions/)، [پروتکل‌ها](https://velivpn.com/fa/docs/protocols/)
 
 ## سرور شخصی
+
+<p>
+<img src="images/en/server.webp" width="70%" alt="سرور شخصی در برنامه">
+</p>
 
 شما سرور را اجاره می‌کنید و بقیهٔ کار با برنامه است. حدود 15 دقیقه طول می‌کشد و فقط به هاستینگ پول می‌دهید.
 
@@ -139,6 +148,10 @@ chmod +x Veli-*.AppImage
 بیشتر: [سرور شخصی](https://velivpn.com/fa/docs/server/)، [سرور Windows](https://velivpn.com/fa/docs/windows-server/). با ترمینال راحت‌ترید؟ [veli-panel](https://github.com/velivpn/veli-panel) را ببینید.
 
 ## مسیریابی
+
+<p>
+<img src="images/en/apps-and-sites.webp" width="70%" alt="صفحهٔ Apps and sites">
+</p>
 
 اینکه چه چیزی از VPN بگذرد در «Apps and sites» تعیین می‌شود. دو حالت دارد:
 

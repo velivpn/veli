@@ -8,6 +8,11 @@
 
 **[Скачать](https://velivpn.com/ru/download/)** · [Сайт](https://velivpn.com/ru/) · [Справка](https://velivpn.com/ru/docs/)
 
+<p>
+<img src="images/ru/home.webp" width="49%" alt="«Главная», VPN включён">
+<img src="images/ru/profiles.webp" width="49%" alt="«Профили»">
+</p>
+
 - [Скачать](#скачать)
 - [Установить](#установить)
 - [Подключиться за четыре шага](#подключиться-за-четыре-шага)
@@ -106,6 +111,10 @@ chmod +x Veli-*.AppImage
 
 ## Свой сервер
 
+<p>
+<img src="images/ru/server.webp" width="70%" alt="Свой сервер в приложении">
+</p>
+
 Вы арендуете сервер, остальное делает приложение. Это минут 15, и платите вы только хостингу.
 
 1. Арендуйте самый дешёвый VPS у любого хостинга за границей, система Ubuntu 24.04. Хостинг пришлёт IP-адрес, логин и пароль.
@@ -127,6 +136,10 @@ chmod +x Veli-*.AppImage
 Подробнее: [Свой сервер](https://velivpn.com/ru/docs/server/), [Сервер на Windows](https://velivpn.com/ru/docs/windows-server/). Удобнее в терминале? Тогда [veli-panel](https://github.com/velivpn/veli-panel).
 
 ## Что идёт через VPN
+
+<p>
+<img src="images/ru/apps-and-sites.webp" width="70%" alt="«Приложения и сайты»">
+</p>
 
 Это раздел «Приложения и сайты». В нём два режима:
 

@@ -10,6 +10,11 @@
 
 **[تنزيل](https://velivpn.com/ar/download/)** · [الموقع](https://velivpn.com/ar/) · [التوثيق](https://velivpn.com/ar/docs/)
 
+<p>
+<img src="images/ar/home.webp" width="49%" alt="الشاشة الرئيسية وVPN يعمل">
+<img src="images/ar/profiles.webp" width="49%" alt="الملفات">
+</p>
+
 - [تنزيل](#تنزيل)
 - [التثبيت](#التثبيت)
 - [الاتصال في أربع خطوات](#الاتصال-في-أربع-خطوات)
@@ -27,13 +32,13 @@
 
 | النظام | أي ملف تأخذ | |
 |---|---|---|
-| Windows 10 و11، معالج x64 | المثبّت، `.exe` | [تنزيل](https://velivpn.com/dl/windows/) |
-| Windows دون تثبيت | النسخة المحمولة، `.zip` | [تنزيل](https://velivpn.com/dl/windows-portable/) |
-| macOS 12 والأحدث، Apple Silicon وIntel | `.dmg` | [تنزيل](https://velivpn.com/dl/macos-arm64/) |
-| Ubuntu 22.04+ وDebian 12+ وLinux Mint 21+ | `.deb`، x86_64 | [تنزيل](https://velivpn.com/dl/linux-deb/) |
-| الأنظمة نفسها على ARM64 | `.deb`، ARM64 | [تنزيل](https://velivpn.com/dl/linux-deb-arm64/) |
-| Fedora 40+ وArch | `.AppImage` | [تنزيل](https://velivpn.com/dl/linux-appimage/) |
-| Android 8.0 والأحدث، وAndroid TV | `.apk` | [تنزيل](https://velivpn.com/dl/android/) |
+| Windows 10 و11، معالج x64 | المثبّت، <code dir="ltr">.exe</code> | [تنزيل](https://velivpn.com/dl/windows/) |
+| Windows دون تثبيت | النسخة المحمولة، <code dir="ltr">.zip</code> | [تنزيل](https://velivpn.com/dl/windows-portable/) |
+| macOS 12 والأحدث، Apple Silicon وIntel | <code dir="ltr">.dmg</code> | [تنزيل](https://velivpn.com/dl/macos-arm64/) |
+| Ubuntu 22.04+ وDebian 12+ وLinux Mint 21+ | <code dir="ltr">.deb</code>، x86_64 | [تنزيل](https://velivpn.com/dl/linux-deb/) |
+| الأنظمة نفسها على ARM64 | <code dir="ltr">.deb</code>، ARM64 | [تنزيل](https://velivpn.com/dl/linux-deb-arm64/) |
+| Fedora 40+ وArch | <code dir="ltr">.AppImage</code> | [تنزيل](https://velivpn.com/dl/linux-appimage/) |
+| Android 8.0 والأحدث، وAndroid TV | <code dir="ltr">.apk</code> | [تنزيل](https://velivpn.com/dl/android/) |
 
 تقود الروابط دائمًا إلى أحدث إصدار. ملفات أصغر لنظام Android، كل منها لمعالج واحد: [veli-android](https://github.com/velivpn/veli-android).
 
@@ -49,7 +54,7 @@
 
 ### macOS
 
-1. افتح ملف `.dmg` وانقل Veli إلى «التطبيقات».
+1. افتح ملف <code dir="ltr">.dmg</code> وانقل Veli إلى «التطبيقات».
 2. في المرة الأولى يقول macOS إنه لا يستطيع التحقق من التطبيق. أغلق الرسالة وافتح «إعدادات النظام ← الخصوصية والأمن»، ثم انزل إلى السطر الخاص بـ Veli Client واضغط «فتح على أي حال». يلزم ذلك مرة واحدة فقط.
 3. اضغط الزر في التنبيه أعلى النافذة وأدخل كلمة المرور: يُثبَّت مكوّن النظام الذي ينشئ النفق.
 
@@ -76,7 +81,7 @@ chmod +x Veli-*.AppImage
 
 <div dir="rtl">
 
-مع AppImage اضغط الزر في التنبيه أعلى النافذة وأدخل كلمة مرور النظام: يُثبَّت مكوّن النظام مرة واحدة. مع `.deb` يكون موجودًا من البداية. لا يعمل التطبيق على Ubuntu 20.04 وDebian 11.
+مع AppImage اضغط الزر في التنبيه أعلى النافذة وأدخل كلمة مرور النظام: يُثبَّت مكوّن النظام مرة واحدة. مع <code dir="ltr">.deb</code> يكون موجودًا من البداية. لا يعمل التطبيق على Ubuntu 20.04 وDebian 11.
 
 ### Android والتلفاز
 
@@ -99,10 +104,10 @@ chmod +x Veli-*.AppImage
 
 | ماذا لديك | كيف يبدو |
 |---|---|
-| رابط لخادم واحد | `vless://` و`vmess://` و`trojan://` و`ss://` و`hysteria2://` و`tuic://` و`veli://` |
-| اشتراك | عنوان يبدأ بـ `https://` |
-| ملف WireGuard أو AmneziaWG | `.conf` |
-| ملف OpenVPN | `.ovpn` |
+| رابط لخادم واحد | <code dir="ltr">vless://</code> و<code dir="ltr">vmess://</code> و<code dir="ltr">trojan://</code> و<code dir="ltr">ss://</code> و<code dir="ltr">hysteria2://</code> و<code dir="ltr">tuic://</code> و<code dir="ltr">veli://</code> |
+| اشتراك | عنوان يبدأ بـ <code dir="ltr">https://</code> |
+| ملف WireGuard أو AmneziaWG | <code dir="ltr">.conf</code> |
+| ملف OpenVPN | <code dir="ltr">.ovpn</code> |
 | اشتراك Clash | عنوان أو ملف YAML |
 
 - الرابط الواحد يصبح صفًا في «ملفات التعريف». والاشتراك يصبح مجموعة بخوادمها، ويتحدّث وحده.
@@ -115,6 +120,10 @@ chmod +x Veli-*.AppImage
 المزيد: [رابط أو اشتراك](https://velivpn.com/ar/docs/subscriptions/)، [البروتوكولات](https://velivpn.com/ar/docs/protocols/)
 
 ## خادمك الخاص
+
+<p>
+<img src="images/ar/server.webp" width="70%" alt="خادمك الخاص في التطبيق">
+</p>
 
 أنت تستأجر الخادم والتطبيق يتولّى الباقي. يستغرق ذلك نحو 15 دقيقة، ولا تدفع إلا لشركة الاستضافة.
 
@@ -137,6 +146,10 @@ chmod +x Veli-*.AppImage
 المزيد: [خادمك الخاص](https://velivpn.com/ar/docs/server/)، [خادم بنظام Windows](https://velivpn.com/ar/docs/windows-server/). تفضّل الطرفية؟ انظر [veli-panel](https://github.com/velivpn/veli-panel).
 
 ## ما يمر عبر VPN
+
+<p>
+<img src="images/ar/apps-and-sites.webp" width="70%" alt="التطبيقات والمواقع">
+</p>
 
 هذا في قسم «التطبيقات والمواقع». هناك وضعان:
 

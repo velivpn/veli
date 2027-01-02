@@ -8,6 +8,11 @@
 
 **[下载](https://velivpn.com/zh/download/)** · [网站](https://velivpn.com/zh/) · [文档](https://velivpn.com/zh/docs/)
 
+<p>
+<img src="images/zh/home.webp" width="49%" alt="主页，VPN 已开启">
+<img src="images/zh/profiles.webp" width="49%" alt="配置">
+</p>
+
 - [下载](#下载)
 - [安装](#安装)
 - [四步连接](#四步连接)
@@ -106,6 +111,10 @@ chmod +x Veli-*.AppImage
 
 ## 自己的服务器
 
+<p>
+<img src="images/zh/server.webp" width="70%" alt="应用中的自有服务器">
+</p>
+
 你租服务器，其余的交给应用。大约 15 分钟，只需要付主机商的钱。
 
 1. 在任意一家境外主机商租一台最便宜的 VPS，系统选 Ubuntu 24.04。主机商会发来 IP 地址、用户名和密码。
@@ -128,7 +137,11 @@ chmod +x Veli-*.AppImage
 
 ## 什么走 VPN
 
-在「应用和网站」里设置。有两种模式：
+<p>
+<img src="images/zh/apps-and-sites.webp" width="70%" alt="应用与网站">
+</p>
+
+在「应用与网站」里设置。有两种模式：
 
 - **除以下之外全部走 VPN……** 全部流量进隧道，列表里的直连：银行、本地网站、打印机。默认就是这样。
 - **仅以下走 VPN……** 反过来：只有列表里的网站和应用走 VPN。
@@ -182,7 +195,7 @@ chmod +x Veli-*.AppImage
 | 连接或断开 | `Ctrl+Enter` |
 | 在任何程序里连接或断开 | `Ctrl+Alt+V` |
 | 查找任何操作或服务器 | `Ctrl+K` |
-| 主页、配置、应用和网站、诊断、设置 | `Ctrl+1` … `Ctrl+5` |
+| 主页、配置、应用与网站、诊断、设置 | `Ctrl+1` … `Ctrl+5` |
 | 新建配置 | `Ctrl+N` |
 | 导入文件 | `Ctrl+O` |
 | 完整列表 | `F1` |
@@ -200,7 +213,7 @@ Mac 上用 ⌘ 代替 Ctrl。
 | 显示已连接，但没有网络 | 网络切断了这类连接。应用会自己换一种方式。还不行就换一台服务器，或用 VLESS Reality |
 | 网站打不开 | 开着 kill switch 时，等按钮变绿。检查是不是在「仅以下走 VPN……」模式 |
 | 另一个 VPN 开着 | 关掉它，只留一个。两个同时开会互相干扰 |
-| 银行打不开 | 「应用和网站」→「从列表中选择」→ 你的国家，或把银行网站加入例外 |
+| 银行打不开 | 「应用与网站」→「从列表中选择」→ 你的国家，或把银行网站加入例外 |
 | 找不到打印机 | 「设置」→「安全」→「允许局域网」 |
 | 规则不生效 | 点「重新连接」。WireGuard、AmneziaWG 和 OpenVPN 上只有 IP 地址有效 |
 | 地址没有变 | 「诊断」→「隐私」。检查模式，以及有没有 IPv6 泄漏 |

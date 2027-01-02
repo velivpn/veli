@@ -8,6 +8,11 @@ A free VPN app for Windows, macOS, Linux, Android and Android TV. Paste a link f
 
 **[Download](https://velivpn.com/download/)** · [Website](https://velivpn.com) · [Docs](https://velivpn.com/docs/)
 
+<p>
+<img src="images/en/home.webp" width="49%" alt="Home, the VPN is on">
+<img src="images/en/profiles.webp" width="49%" alt="Profiles">
+</p>
+
 - [Download](#download)
 - [Install](#install)
 - [Connect in four steps](#connect-in-four-steps)
@@ -106,6 +111,10 @@ More: [Link or subscription](https://velivpn.com/docs/subscriptions/), [Protocol
 
 ## Your own server
 
+<p>
+<img src="images/en/server.webp" width="70%" alt="Your own server in the app">
+</p>
+
 You rent a server, the app does the rest. It takes about 15 minutes, and you pay only the host.
 
 1. Rent the cheapest VPS from any host, with Ubuntu 24.04. The host sends you an IP address, a login and a password.
@@ -127,6 +136,10 @@ What you can do with the server later, from the same screen:
 More: [Your server](https://velivpn.com/docs/server/), [Windows server](https://velivpn.com/docs/windows-server/). If you prefer a terminal, see [veli-panel](https://github.com/velivpn/veli-panel).
 
 ## What goes through the VPN
+
+<p>
+<img src="images/en/apps-and-sites.webp" width="70%" alt="Apps and sites">
+</p>
 
 This is in "Apps and sites". There are two modes:
 
